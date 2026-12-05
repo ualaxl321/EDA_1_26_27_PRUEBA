@@ -28,19 +28,19 @@ public class Biblioteca {
 			//Ya sabes, si line está vacía o comienza con el carácter # --> ignoramos esa línea
 			//Para parsear haz uso de split(",")
 			//5 líneas
-			if (line.isEmpty()) continue;
+			if (line.isBlank()) continue;
 			if (line.startsWith("#")) continue;
 			String[] items = line.split(",");
 			if (items.length != 5) continue;
-			Artista  newArt = new Artista (items[0], items[1], items[2], items[3]);
+			Artista artista = new Artista(items[0], items[1], items[2], items[3]);
 			
 			//Para eliminar los caracteres { y } haz uso de substring()
 			//Y para separar los nombres, split(";"), ¿verdad?
 			//substring() + split() en una única línea
 			//3 líneas
 			String[] aux = items[4].substring(1, items[4].length()-1).split(";");
-			newArt.addMiembros(aux);
-			this.artistas.add(newArt);
+			artista.addMiembros(aux);
+			this.artistas.add(artista);
 		}
 		scan.close();
 	}
@@ -55,22 +55,36 @@ public class Biblioteca {
 		
 		//limpiamos estructuras
 		//2 líneas
-		if(this.canciones != null) this.canciones.clear();
+		this.albumes.clear();
+		this.canciones.clear();
 		
 		Scanner scan = new Scanner(input);
 		while(scan.hasNextLine()) {
 			String line = scan.nextLine().trim();
 			//muy similar al método de carga de archivo anterior
-			if (line.isEmpty()) continue;
+			if (line.isBlank()) continue;
 			if (line.startsWith("#")) continue;
 			String[] items = line.split(",");
 			if (items.length != 6) continue;
-			Cancion newCan = new Cancion (items[0], items[1], items[2], items[3], items[4]);
-			String[] aux = items[5].substring(1, items[5].length()-1).split(";");
-			for (String nombre : aux) {
-				newCan.addArtistas(new Artista(nombre));
+			if (items[0].equals("titulo") || items[0].equals("título")) continue;
+			
+			Cancion cancion = new Cancion(items[0].trim(), items[1].trim(), items[2].trim(), items[3].trim(), items[4].trim());
+			String artistas = items[5].replaceAll("[\\[\\]{}]", "");
+			
+			for (String nombre : artistas.split(";")) {
+				if (nombre.isBlank()) continue;
+				for (Artista artista : this.artistas) {
+					if (artista.getNombre().equals(nombre)) {
+						cancion.addArtistas(artista);
+						break;
+					}
+				}
 			}
-			this.canciones.add(newCan);
+			
+			if (cancion.getNombresArtistas() != null && !cancion.getNombresArtistas().isEmpty()) {
+	        	this.canciones.add(cancion);
+	        }
+			
 		}
 		scan.close();
 	}
@@ -94,13 +108,33 @@ public class Biblioteca {
 			if (line.isEmpty()) continue;
 			if (line.startsWith("#")) continue;
 			String[] items = line.split(",");
-			if (items.length != 6) continue;
-			Album newAl = new Album (items[0], items[1], items[2], items[3], items[4]);
-			String[] aux = items[5].substring(1, items[5].length()-1).split(";");
-			for (String nombre : aux) {
-				newAl.addCanciones(new Cancion(nombre));
+			if (items.length != 5) continue;
+			if (items[0].equals("titulo") || items[0].equals("titulo")) continue;
+			
+			Album album = new Album(items[0].trim(), items[1].trim(), items[3].trim());
+			for (Artista artista : this.artistas) {
+				if (artista.getNombre().equals(items[2].trim())) {
+					album.setArtista(artista);
+					break;
+				}
 			}
-			this.albumes.add(newAl);
+			
+			String canciones = items[4].replaceAll("[\\[\\]{}]", "");
+			for (String nombre : canciones.split(";")) {
+				if (nombre.isBlank()) continue;
+				for (Cancion cancion : this.canciones) {
+					if (cancion.getTitulo().equals(nombre)) {
+						album.addCanciones(cancion);
+						break;
+					}
+				}
+			}
+			
+			if (album.getArtista() != null && album.getCanciones() != null && !album.getCanciones().isEmpty()) {
+				if (!this.albumes.contains(album)) {
+					this.albumes.add(album);
+				}
+			}
 		}
 		scan.close();	
 	}
@@ -121,10 +155,12 @@ public class Biblioteca {
 		ArrayList<String> result = new ArrayList<>();
 		//2 for() anidados
 		//¿Es necesario el uso de break? Analiza y decide.
-		for (Album aux : albumes) {
-			for (String aux2 : aux.getCanciones()) {
-				if (aux2.toLowerCase().equals(titulo.toLowerCase())) {
-					result.add(aux.getTitulo() + " (" + aux.getArtista() + ")");
+		for (Album album : this.albumes) {
+			if (album.getCanciones() == null) continue;
+			for (String cancion : album.getCanciones()) {
+				if (cancion.toLowerCase().equals(titulo.toLowerCase())) {
+					String artista = (album.getArtista() != null) ? album.getArtista().getNombre() : "sinArtista";
+					result.add(album.getTitulo() + " (" + artista + ")");
 					break;
 				}
 			}
@@ -136,10 +172,10 @@ public class Biblioteca {
 		ArrayList<String> result = new ArrayList<>();
 		//1 único for()
 		//Haz uso de continue; al menos 2 continue debe haber.
-		for (Cancion can : canciones) {
-			if(!(can.getNombresArtistas().contains(nombre))) continue;
-			if(result.contains(can.getGenero())) continue;
-			result.add(can.getGenero());
+		for (Cancion cancion : this.canciones) {
+			if (!(cancion.getNombresArtistas().contains(nombre))) continue;
+			if (result.contains(cancion.getGenero())) continue;
+			result.add(cancion.getGenero());
 		}
 		return result;
 	}
@@ -150,11 +186,9 @@ public class Biblioteca {
 		if (pos == -1) return null;
 		int suma = 0;
 		//1 for()
-		for (String can : this.albumes.get(pos).getCanciones()) {
-			int posCancion = this.canciones.indexOf(new Cancion(can));
-			if (posCancion != -1) {
-				suma += this.canciones.get(posCancion).getDuracion();
-			}
+		for (String cancion : this.albumes.get(pos).getCanciones()) {
+			int posCancion = this.canciones.indexOf(new Cancion(cancion));
+			if (posCancion != -1) suma += this.canciones.get(posCancion).getDuracion();
 		}
 		return suma;
 	}
@@ -163,16 +197,13 @@ public class Biblioteca {
 		ArrayList<String> result = new ArrayList<>();
 		//2 for() anidados
 		//Resuelto con solo 7 líneas...¿mejoramos propuesta?
-		for (Album aux : albumes) {
-			if (aux.getArtista().equals(aux.getArtista())) continue;
-			for (String aux2 : aux.getCanciones()) {
-				int pos = canciones.indexOf(new Cancion(aux2));
-				if (pos != -1 && canciones.get(pos).getNombresArtistas().contains(nombreArtista)) {
-					result.add(aux2 + "(" + aux.getTitulo() + ")");
-				}
+		for (Album album : this.albumes) {
+			if (album.getArtista() != null && album.getArtista().getNombre().equals(nombreArtista)) continue;
+			for (String cancion : album.getCanciones()) {
+				int pos = canciones.indexOf(new Cancion(cancion));
+				if (pos != -1 && canciones.get(pos).getNombresArtistas().contains(nombreArtista)) result.add(cancion + " (" + album.getTitulo() + ")");
 			}
 		}
-		
 		return result;
 	}
 }

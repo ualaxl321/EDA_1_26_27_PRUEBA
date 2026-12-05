@@ -12,11 +12,11 @@ public class Artista {
     public Artista(String...values){
     	if (values.length !=4) throw new RuntimeException ("Formato: nombre, ciudad, año, imagenURL");
     	//5 líneas
-    	this.nombre = values[0]; //Posición 0 del array = nombre
-    	this.ciudad = values[1]; //Posición 1 del array = ciudad
-    	this.anyo = Integer.parseInt(values[2]); //Se hace parseInt para convertir de String a int
-    	this.imagenUrl = values[3];
-    	this.miembros = new ArrayList<String>();
+    	this.nombre = values[0];
+    	this.ciudad = values[1];
+    	this.anyo = Integer.parseInt(values[2]);
+    	this.imagenUrl = values [3];
+    	this.miembros = new ArrayList<>();
     }
     
     public Artista(String nombre) { //Este sería el constructor de búsqueda (ligero)
@@ -51,16 +51,16 @@ public class Artista {
     public void addMiembros(String...miembros) {
     	//Si miembros == null no hago nada
     	//1 for()
-    	if (miembros == null || this.miembros == null) return;
-    	for (String str : miembros) {
-    		if (str == null || str.isBlank() || this.miembros.contains(str)) continue;
-			this.miembros.add(str);
+    	if (this.miembros == null || miembros == null) return;
+    	for (String miembro : miembros) {
+			if (miembro == null || miembro.isBlank() || this.miembros.contains(miembro)) continue;
+    		this.miembros.add(miembro);
 		}
     }
     
     public void clear() {
     	//2 líneas
-    	if (miembros == null) return;
+    	if (this.miembros == null) return;
     	this.miembros.clear();
     }
     
