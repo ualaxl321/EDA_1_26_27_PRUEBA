@@ -1,6 +1,7 @@
 package auxiliar;
 
 import java.time.LocalDate;
+import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.util.Locale;
 
@@ -8,6 +9,10 @@ public class Format {
 	
 	public static String formatFecha(String fecha) {
 		return LocalDate.parse(fecha).format(DateTimeFormatter.ofPattern("dd-MM-yyyy"));	
+	}
+	
+	public static String formatFechaHora(String fechaHora) {
+		return LocalDateTime.parse(fechaHora, DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm")).format(DateTimeFormatter.ofPattern("dd-MM-yyyy HH:mm"));	
 	}
 	
 	public static String formatDouble(double v) {

@@ -1,0 +1,779 @@
+#repositorio,cuenta_github,estado,detalle,fecha
+     
+EstebanSanzMetagrossEDA12027,alumno079,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-07 14:13
+EstebanSanzMetagrossEDA12027,alumno079,OK,"repo ya existía; escritura concedida",2026-10-07 14:15
+ParraSotoLugiaEDA12027,alumno021,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-07 14:36
+ParraSotoLugiaEDA12027,alumno021,OK,"repo ya existía; escritura concedida",2026-10-07 20:32
+    
+MendezGimenezChanseyEDA12027,alumno096,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:30
+DominguezCastroElectrodeEDA12027,alumno086,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:30
+SuarezMartinRemoraidHorseaEDA12027,alumno073,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:30
+PerezMolinaGirafarigEDA12027,alumno103,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:30
+
+
+OliveiraCostaPichuEDA12027,alumno113,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:30
+RodriguezFerrerKinglerEDA12027,alumno118,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:30
+AguilarIbanezAbraEDA12027,alumno194,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:31
+SantosMoraDonphanEDA12027,alumno128,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:31
+SaezGuerreroPidgeyEDA12027,alumno164,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:31
+FerrerPastorSpinarakEDA12027,alumno088,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:31
+AnderssonIdrissiSnubbullEDA12027,alumno185,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:31
+AguilarReyesDunsparceEDA12027,alumno100,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:31
+SinghPetrovDelibirdEDA12027,alumno028,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:31
+MarinSquirtleEDA12027,alumno167,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:31
+MonteroDuranAggronEDA12027,alumno067,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:31
+AmraniKhalilZapdosEDA12027,alumno159,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:31
+CamaraSanzPiloswineEDA12027,alumno065,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:32
+
+
+RojasGutierrezPoliwhirlEDA12027,alumno009,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:32
+GallegoSerranoWeepinbellEDA12027,alumno221,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:32
+KovacsCrespoArticunoEDA12027,alumno026,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:32
+BlancoAriasMachampRaichuEDA12027,alumno133,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:32
+BenitezCanoTentacruelEDA12027,alumno110,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:32
+IbanezAlvarezWeedleEDA12027,alumno123,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:32
+GallardoJimenezTrapinchEDA12027,alumno004,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:32
+DominguezAlvarezGolduckEDA12027,alumno007,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:32
+MahmoudCostaOmanyteEDA12027,alumno203,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:32
+GallardoSanzUnownEDA12027,alumno200,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:33
+GallardoVargasBlisseyEDA12027,alumno016,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:33
+IdrissiWangMarshtompNidorinaEDA12027,alumno061,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:33
+RussoSantiagoAzumarillEDA12027,alumno190,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:33
+SerranoMonteroQwilfishGardevoirEDA12027,alumno201,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:33
+GarridoSotoSnubbullEDA12027,alumno228,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:33
+CastroCruzRattataSlowpokeEDA12027,alumno078,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:33
+JimenezBravoSpearowEDA12027,alumno141,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:33
+DuranNunezPichuEDA12027,alumno154,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:33
+GimenezIglesiasSeakingEDA12027,alumno011,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:33
+MahmoudMensahHitmonleeEDA12027,alumno126,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:34
+AlvarezJimenezElectabuzzEDA12027,alumno202,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:34
+FerrariMahmoudLarvitarTyphlosionEDA12027,alumno162,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:34
+DialloOrtegaMeganiumEDA12027,alumno115,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:34
+CastilloDominguezGrovyleEDA12027,alumno149,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:34
+DialloSotoAlakazamEDA12027,alumno045,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:34
+PatelGomezGolemEDA12027,alumno116,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:34
+AriasMedinaAronEDA12027,alumno166,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:34
+SchmidtCastilloMagnemiteEDA12027,alumno104,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:34
+AmraniAriasSwabluEDA12027,alumno214,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:34
+BakrDuboisPoliwagEDA12027,alumno038,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:35
+NovakOliveiraPoliwhirlSlugmaEDA12027,alumno197,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:35
+MendezCamposSneaselMagbyEDA12027,alumno050,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:35
+SanchezBellossomEDA12027,alumno136,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-08 19:35
+MendezGimenezChanseyEDA12027,alumno096,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:04
+DominguezCastroElectrodeEDA12027,alumno086,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:04
+SuarezMartinRemoraidHorseaEDA12027,alumno073,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:04
+PerezMolinaGirafarigEDA12027,alumno103,OK,"repo ya existía; escritura concedida",2026-10-09 07:04
+OliveiraCostaPichuEDA12027,alumno113,OK,"repo ya existía; escritura concedida",2026-10-09 07:04
+RodriguezFerrerKinglerEDA12027,alumno118,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:04
+AguilarIbanezAbraEDA12027,alumno194,OK,"repo ya existía; escritura concedida",2026-10-09 07:04
+SantosMoraDonphanEDA12027,alumno128,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:04
+SaezGuerreroPidgeyEDA12027,alumno164,OK,"repo ya existía; escritura concedida",2026-10-09 07:04
+FerrerPastorSpinarakEDA12027,alumno088,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:04
+AnderssonIdrissiSnubbullEDA12027,alumno185,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:04
+AguilarReyesDunsparceEDA12027,alumno100,OK,"repo ya existía; escritura concedida",2026-10-09 07:04
+SinghPetrovDelibirdEDA12027,alumno028,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:04
+MarinSquirtleEDA12027,alumno167,OK,"repo ya existía; escritura concedida",2026-10-09 07:04
+MonteroDuranAggronEDA12027,alumno067,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:04
+
+
+AmraniKhalilZapdosEDA12027,alumno159,OK,"repo ya existía; escritura concedida",2026-10-09 07:04
+CamaraSanzPiloswineEDA12027,alumno065,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:04
+RojasGutierrezPoliwhirlEDA12027,alumno009,OK,"repo ya existía; escritura concedida",2026-10-09 07:04
+GallegoSerranoWeepinbellEDA12027,alumno221,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:04
+KovacsCrespoArticunoEDA12027,alumno026,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:04
+BlancoAriasMachampRaichuEDA12027,alumno133,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:04
+BenitezCanoTentacruelEDA12027,alumno110,OK,"repo ya existía; escritura concedida",2026-10-09 07:05
+IbanezAlvarezWeedleEDA12027,alumno123,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+GallardoJimenezTrapinchEDA12027,alumno004,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+DominguezAlvarezGolduckEDA12027,alumno007,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+MahmoudCostaOmanyteEDA12027,alumno203,OK,"repo ya existía; escritura concedida",2026-10-09 07:05
+GallardoSanzUnownEDA12027,alumno200,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+GallardoVargasBlisseyEDA12027,alumno016,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+IdrissiWangMarshtompNidorinaEDA12027,alumno061,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+RussoSantiagoAzumarillEDA12027,alumno190,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+SerranoMonteroQwilfishGardevoirEDA12027,alumno201,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+GarridoSotoSnubbullEDA12027,alumno228,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+CastroCruzRattataSlowpokeEDA12027,alumno078,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+JimenezBravoSpearowEDA12027,alumno141,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+DuranNunezPichuEDA12027,alumno154,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+GimenezIglesiasSeakingEDA12027,alumno011,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+MahmoudMensahHitmonleeEDA12027,alumno126,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+AlvarezJimenezElectabuzzEDA12027,alumno202,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+FerrariMahmoudLarvitarTyphlosionEDA12027,alumno162,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+DialloOrtegaMeganiumEDA12027,alumno115,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+CastilloDominguezGrovyleEDA12027,alumno149,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+DialloSotoAlakazamEDA12027,alumno045,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+PatelGomezGolemEDA12027,alumno116,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+AriasMedinaAronEDA12027,alumno166,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+SchmidtCastilloMagnemiteEDA12027,alumno104,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+AmraniAriasSwabluEDA12027,alumno214,OK,"repo ya existía; escritura concedida",2026-10-09 07:05
+BakrDuboisPoliwagEDA12027,alumno038,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+NovakOliveiraPoliwhirlSlugmaEDA12027,alumno197,OK,"repo ya existía; escritura concedida",2026-10-09 07:05
+
+
+
+MendezCamposSneaselMagbyEDA12027,alumno050,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+SanchezBellossomEDA12027,alumno136,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 07:05
+KovacsLozanoBlastoiseEDA12027,alumno226,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:05
+YilmazDuboisHeracrossEDA12027,alumno146,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:06
+GuerreroMarquezChinchouParasectEDA12027,alumno178,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:06
+VazquezMoralesBulbasaurEDA12027,alumno148,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:06
+FernandezSaezSkiploomEDA12027,alumno160,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:06
+OliveiraDialloHeracrossHorseaEDA12027,alumno205,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:06
+BlancoCarrascoLedybaEDA12027,alumno027,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:06
+MonteroMarinElectabuzzEDA12027,alumno015,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:06
+VazquezSuarezYanmaEDA12027,alumno020,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:06
+IonescuMedinaWeezingEDA12027,alumno072,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:06
+SchmidtBenitezJolteonEDA12027,alumno209,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:06
+FloresMendezOmanyteEDA12027,alumno196,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:06
+EstebanAipomEDA12027,alumno134,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:07
+CabreraMartinForretressCombuskenEDA12027,alumno002,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:07
+RojasCarmonaGrovyleEDA12027,alumno181,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:07
+PrietoMarquezPinecoEDA12027,alumno187,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:07
+HidalgoIglesiasPoliwhirlEDA12027,alumno172,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:07
+IvanovMorenoCleffaMudkipEDA12027,alumno138,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:07
+MoralesMedinaTorchicEDA12027,alumno158,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:07
+MullerMahmoudCorsolaEDA12027,alumno049,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:07
+FuentesBenitezKabutoEDA12027,alumno135,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:07
+AlonsoNavarroSuicuneEDA12027,alumno188,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:07
+HorvatAguilarJumpluffBlazikenEDA12027,alumno193,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:08
+PenaCanoGoldeenEDA12027,alumno022,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:08
+LorenzoMartinezClefairyEDA12027,alumno199,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:08
+DialloVazquezGrowlitheGligarEDA12027,alumno195,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:08
+FerrerVargasMewtwoEDA12027,alumno071,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:08
+SolerDelgadoOmastarEDA12027,alumno112,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:08
+MoralesJumpluffEDA12027,alumno140,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:08
+ReyesRamosForretressEDA12027,alumno062,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:08
+JimenezFloresHitmonchanEDA12027,alumno031,ERROR,"la cuenta de GitHub no existe",2026-10-09 07:08
+LorenzoSkiploomEDA12027,alumno152,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:08
+CortesGallardoSalamenceEDA12027,alumno229,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:08
+MartinMunozSunkernEDA12027,alumno037,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:08
+OrtizAlvarezZapdosEDA12027,alumno006,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:09
+PenaCarmonaPoliwhirlEDA12027,alumno060,ERROR,"la cuenta de GitHub no existe",2026-10-09 07:09
+HorvatOrtegaForretressEDA12027,alumno139,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:09
+MonteroVicenteUrsaringWigglytuffEDA12027,alumno186,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:09
+MonteroVazquezTaurosEDA12027,alumno175,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:09
+HorvatParraSunkernEDA12027,alumno064,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:09
+ParraBenitezWeedleJigglypuffEDA12027,alumno030,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:09
+MullerMachokeEDA12027,alumno208,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:09
+VidalPrietoCelebiEDA12027,alumno102,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:09
+RossiCarmonaSlugmaEDA12027,alumno048,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:09
+LorenzoReyesCharizardEDA12027,alumno184,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:09
+DiezTogepiEDA12027,alumno217,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:10
+BravoDelgadoGravelerEDA12027,alumno092,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:10
+NowakMoraMarowakEDA12027,alumno042,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:10
+ReyesGonzalezLickitungHitmonleeEDA12027,alumno084,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 07:10
+MendezGimenezChanseyEDA12027,alumno096,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:28
+DominguezCastroElectrodeEDA12027,alumno086,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:28
+SuarezMartinRemoraidHorseaEDA12027,alumno073,OK,"repo ya existía; escritura concedida",2026-10-09 22:28
+RodriguezFerrerKinglerEDA12027,alumno118,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:28
+SantosMoraDonphanEDA12027,alumno128,OK,"repo ya existía; escritura concedida",2026-10-09 22:28
+FerrerPastorSpinarakEDA12027,alumno088,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:28
+AnderssonIdrissiSnubbullEDA12027,alumno185,OK,"repo ya existía; escritura concedida",2026-10-09 22:28
+SinghPetrovDelibirdEDA12027,alumno028,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:28
+MonteroDuranAggronEDA12027,alumno067,OK,"repo ya existía; escritura concedida",2026-10-09 22:28
+CamaraSanzPiloswineEDA12027,alumno065,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:28
+GallegoSerranoWeepinbellEDA12027,alumno221,OK,"repo ya existía; escritura concedida",2026-10-09 22:28
+KovacsCrespoArticunoEDA12027,alumno026,OK,"repo ya existía; escritura concedida",2026-10-09 22:28
+BlancoAriasMachampRaichuEDA12027,alumno133,OK,"repo ya existía; escritura concedida",2026-10-09 22:28
+IbanezAlvarezWeedleEDA12027,alumno123,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:28
+GallardoJimenezTrapinchEDA12027,alumno004,OK,"repo ya existía; escritura concedida",2026-10-09 22:28
+DominguezAlvarezGolduckEDA12027,alumno007,OK,"repo ya existía; escritura concedida",2026-10-09 22:28
+GallardoSanzUnownEDA12027,alumno200,OK,"repo ya existía; escritura concedida",2026-10-09 22:28
+GallardoVargasBlisseyEDA12027,alumno016,OK,"repo ya existía; escritura concedida",2026-10-09 22:28
+IdrissiWangMarshtompNidorinaEDA12027,alumno061,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:28
+RussoSantiagoAzumarillEDA12027,alumno190,OK,"repo ya existía; escritura concedida",2026-10-09 22:28
+SerranoMonteroQwilfishGardevoirEDA12027,alumno201,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:28
+GarridoSotoSnubbullEDA12027,alumno228,OK,"repo ya existía; escritura concedida",2026-10-09 22:29
+CastroCruzRattataSlowpokeEDA12027,alumno078,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:29
+JimenezBravoSpearowEDA12027,alumno141,OK,"repo ya existía; escritura concedida",2026-10-09 22:29
+DuranNunezPichuEDA12027,alumno154,OK,"repo ya existía; escritura concedida",2026-10-09 22:29
+GimenezIglesiasSeakingEDA12027,alumno011,OK,"repo ya existía; escritura concedida",2026-10-09 22:29
+MahmoudMensahHitmonleeEDA12027,alumno126,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:29
+AlvarezJimenezElectabuzzEDA12027,alumno202,OK,"repo ya existía; escritura concedida",2026-10-09 22:29
+FerrariMahmoudLarvitarTyphlosionEDA12027,alumno162,OK,"repo ya existía; escritura concedida",2026-10-09 22:29
+DialloOrtegaMeganiumEDA12027,alumno115,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:29
+	CastilloDominguezGrovyleEDA12027,alumno149,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:29
+DialloSotoAlakazamEDA12027,alumno045,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:29
+PatelGomezGolemEDA12027,alumno116,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:29
+AriasMedinaAronEDA12027,alumno166,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:29
+			SchmidtCastilloMagnemiteEDA12027,alumno104,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:29
+BakrDuboisPoliwagEDA12027,alumno038,OK,"repo ya existía; escritura concedida",2026-10-09 22:29
+  MendezCamposSneaselMagbyEDA12027,alumno050,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:29
+SanchezBellossomEDA12027,alumno136,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:29
+KovacsLozanoBlastoiseEDA12027,alumno226,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:29
+YilmazDuboisHeracrossEDA12027,alumno146,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:29
+
+  			
+GuerreroMarquezChinchouParasectEDA12027,alumno178,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:29
+VazquezMoralesBulbasaurEDA12027,alumno148,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:29
+FernandezSaezSkiploomEDA12027,alumno160,OK,"repo ya existía; escritura concedida",2026-10-09 22:29
+OliveiraDialloHeracrossHorseaEDA12027,alumno205,OK,"repo ya existía; escritura concedida",2026-10-09 22:29
+BlancoCarrascoLedybaEDA12027,alumno027,OK,"repo ya existía; escritura concedida",2026-10-09 22:29
+MonteroMarinElectabuzzEDA12027,alumno015,OK,"repo ya existía; escritura concedida",2026-10-09 22:29
+VazquezSuarezYanmaEDA12027,alumno020,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:29
+IonescuMedinaWeezingEDA12027,alumno072,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:30
+SchmidtBenitezJolteonEDA12027,alumno209,OK,"repo ya existía; escritura concedida",2026-10-09 22:30
+FloresMendezOmanyteEDA12027,alumno196,OK,"repo ya existía; escritura concedida",2026-10-09 22:30
+EstebanAipomEDA12027,alumno134,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:30
+CabreraMartinForretressCombuskenEDA12027,alumno002,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:30
+	RojasCarmonaGrovyleEDA12027,alumno181,OK,"repo ya existía; escritura concedida",2026-10-09 22:30
+	PrietoMarquezPinecoEDA12027,alumno187,OK,"repo ya existía; escritura concedida",2026-10-09 22:30
+HidalgoIglesiasPoliwhirlEDA12027,alumno172,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:30
+IvanovMorenoCleffaMudkipEDA12027,alumno138,OK,"repo ya existía; escritura concedida",2026-10-09 22:30
+MoralesMedinaTorchicEDA12027,alumno158,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:30
+MullerMahmoudCorsolaEDA12027,alumno049,OK,"repo ya existía; escritura concedida",2026-10-09 22:30
+	FuentesBenitezKabutoEDA12027,alumno135,OK,"repo ya existía; escritura concedida",2026-10-09 22:30
+AlonsoNavarroSuicuneEDA12027,alumno188,OK,"repo ya existía; escritura concedida",2026-10-09 22:30
+HorvatAguilarJumpluffBlazikenEDA12027,alumno193,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:30
+PenaCanoGoldeenEDA12027,alumno022,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:30
+			LorenzoMartinezClefairyEDA12027,alumno199,OK,"repo ya existía; escritura concedida",2026-10-09 22:30
+DialloVazquezGrowlitheGligarEDA12027,alumno195,OK,"repo ya existía; escritura concedida",2026-10-09 22:30
+		FerrerVargasMewtwoEDA12027,alumno071,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:30
+SolerDelgadoOmastarEDA12027,alumno112,OK,"repo ya existía; escritura concedida",2026-10-09 22:30
+MoralesJumpluffEDA12027,alumno140,OK,"repo ya existía; escritura concedida",2026-10-09 22:30
+ReyesRamosForretressEDA12027,alumno062,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:30
+	  LorenzoSkiploomEDA12027,alumno152,OK,"repo ya existía; escritura concedida",2026-10-09 22:30
+CortesGallardoSalamenceEDA12027,alumno229,OK,"repo ya existía; escritura concedida",2026-10-09 22:30
+MartinMunozSunkernEDA12027,alumno037,OK,"repo ya existía; escritura concedida",2026-10-09 22:31
+OrtizAlvarezZapdosEDA12027,alumno006,OK,"repo ya existía; escritura concedida",2026-10-09 22:31
+HorvatOrtegaForretressEDA12027,alumno139,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:31
+MonteroVicenteUrsaringWigglytuffEDA12027,alumno186,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:31
+MonteroVazquezTaurosEDA12027,alumno175,OK,"repo ya existía; escritura concedida",2026-10-09 22:31
+HorvatParraSunkernEDA12027,alumno064,OK,"repo ya existía; escritura concedida",2026-10-09 22:31
+ParraBenitezWeedleJigglypuffEDA12027,alumno030,OK,"repo ya existía; escritura concedida",2026-10-09 22:31
+MullerMachokeEDA12027,alumno208,OK,"repo ya existía; escritura concedida",2026-10-09 22:31
+VidalPrietoCelebiEDA12027,alumno102,OK,"repo ya existía; escritura concedida",2026-10-09 22:31
+RossiCarmonaSlugmaEDA12027,alumno048,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:31
+LorenzoReyesCharizardEDA12027,alumno184,OK,"repo ya existía; escritura concedida",2026-10-09 22:31
+DiezTogepiEDA12027,alumno217,OK,"repo ya existía; escritura concedida",2026-10-09 22:31
+BravoDelgadoGravelerEDA12027,alumno092,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:31
+NowakMoraMarowakEDA12027,alumno042,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:31
+ReyesGonzalezLickitungHitmonleeEDA12027,alumno084,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 22:31
+KovacsOkaforPiloswineEDA12027,alumno019,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:31
+	CortesVargasTrapinchEDA12027,alumno075,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:31
+	PereiraWangRayquazaEDA12027,alumno145,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:31
+		DominguezSotoCleffaEDA12027,alumno036,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:31
+		RuizPrietoGolduckEDA12027,alumno114,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:32
+			DialloHorvatPonytaEDA12027,alumno173,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:32
+			CanoSandshrewEDA12027,alumno189,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:32
+	OliveiraAlvarezRattataPonytaEDA12027,alumno068,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:32
+		HassanAnderssonUmbreonEDA12027,alumno206,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:32
+	SantiagoReyesLedianEDA12027,alumno055,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:32
+		VidalLozanoForretressEDA12027,alumno191,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:32
+			ChenMensahGrovyleDugtrioEDA12027,alumno063,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:32
+			PatelTraoreEkansClefableEDA12027,alumno013,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:32
+		MoralesDominguezPidgeottoEDA12027,alumno090,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:32
+	GimenezCamposForretressEDA12027,alumno218,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:33
+SanzVargasUrsaringEDA12027,alumno220,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:33
+ReyesDoduoEDA12027,alumno117,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:33
+VelascoRubioOddishEDA12027,alumno069,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:33
+BakrMoraSandslashEDA12027,alumno182,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:33
+BlancoRomeroSuicuneEDA12027,alumno058,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:33
+DiazMoraPsyduckTentacruelEDA12027,alumno093,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:33
+LorenzoIbanezPinsirEDA12027,alumno192,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:33
+LeonNietoQuagsireMewtwoEDA12027,alumno174,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:33
+MartinLorenzoHoothootEDA12027,alumno051,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:33
+SantosCaballeroSlowkingGengarEDA12027,alumno052,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:34
+GutierrezHidalgoZapdosEDA12027,alumno101,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:34
+RamirezGarridoSentretEDA12027,alumno106,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:34
+MedinaCrespoCharizardVenomothEDA12027,alumno122,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:34
+HassanGarridoDewgongEDA12027,alumno010,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:34
+RussoEstebanSpearowEDA12027,alumno041,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:34
+GomezNunezAerodactylNatuEDA12027,alumno210,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:34
+DialloAnderssonGrimerEDA12027,alumno070,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:34
+EstebanGomezVenusaurEDA12027,alumno105,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:34
+MendezEstebanTeddiursaEDA12027,alumno012,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:34
+AriasMartinDelibirdEDA12027,alumno223,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:35
+GutierrezHoundourEDA12027,alumno003,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:35
+ DominguezLopezAriadosEDA12027,alumno169,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:35
+GallardoVicenteMantineEDA12027,alumno066,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:35
+MarinAlonsoCloysterTreeckoEDA12027,alumno032,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:35
+TorresRodriguezIvysaurEDA12027,alumno053,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:35
+SantanaCaballeroLarvitarMagbyEDA12027,alumno215,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:35
+HerreroCaballeroHeracrossEDA12027,alumno119,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:35
+LorenzoDuranHoothootEDA12027,alumno054,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:35
+IvanovMahmoudParasEDA12027,alumno077,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:35
+AnderssonPopescuCroconawEDA12027,alumno147,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:36
+GutierrezGallegoNinetalesEDA12027,alumno219,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:36
+BenitezCastroPorygonSpinarakEDA12027,alumno017,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:36
+HidalgoSanzTogeticEDA12027,alumno183,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:36
+GarciaHerreraZapdosEDA12027,alumno125,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:36
+CarmonaCaballeroOmanyteEDA12027,alumno056,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 22:36
+MendezGimenezChanseyEDA12027,alumno096,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:50
+DominguezCastroElectrodeEDA12027,alumno086,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:50
+RodriguezFerrerKinglerEDA12027,alumno118,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:50
+FerrerPastorSpinarakEDA12027,alumno088,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:50
+SinghPetrovDelibirdEDA12027,alumno028,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:50
+CamaraSanzPiloswineEDA12027,alumno065,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:50
+IbanezAlvarezWeedleEDA12027,alumno123,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:50
+IdrissiWangMarshtompNidorinaEDA12027,alumno061,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:50
+SerranoMonteroQwilfishGardevoirEDA12027,alumno201,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:50
+CastroCruzRattataSlowpokeEDA12027,alumno078,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:50
+MahmoudMensahHitmonleeEDA12027,alumno126,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:50
+DialloOrtegaMeganiumEDA12027,alumno115,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:50
+CastilloDominguezGrovyleEDA12027,alumno149,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:50
+DialloSotoAlakazamEDA12027,alumno045,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:50
+PatelGomezGolemEDA12027,alumno116,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:50
+AriasMedinaAronEDA12027,alumno166,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:50
+SchmidtCastilloMagnemiteEDA12027,alumno104,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:50
+MendezCamposSneaselMagbyEDA12027,alumno050,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+SanchezBellossomEDA12027,alumno136,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+KovacsLozanoBlastoiseEDA12027,alumno226,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+YilmazDuboisHeracrossEDA12027,alumno146,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+GuerreroMarquezChinchouParasectEDA12027,alumno178,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+VazquezMoralesBulbasaurEDA12027,alumno148,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+VazquezSuarezYanmaEDA12027,alumno020,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+IonescuMedinaWeezingEDA12027,alumno072,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+EstebanAipomEDA12027,alumno134,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+CabreraMartinForretressCombuskenEDA12027,alumno002,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+HidalgoIglesiasPoliwhirlEDA12027,alumno172,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+MoralesMedinaTorchicEDA12027,alumno158,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+HorvatAguilarJumpluffBlazikenEDA12027,alumno193,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+PenaCanoGoldeenEDA12027,alumno022,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+FerrerVargasMewtwoEDA12027,alumno071,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+ReyesRamosForretressEDA12027,alumno062,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+HorvatOrtegaForretressEDA12027,alumno139,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+MonteroVicenteUrsaringWigglytuffEDA12027,alumno186,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+RossiCarmonaSlugmaEDA12027,alumno048,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+BravoDelgadoGravelerEDA12027,alumno092,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+NowakMoraMarowakEDA12027,alumno042,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+ReyesGonzalezLickitungHitmonleeEDA12027,alumno084,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+KovacsOkaforPiloswineEDA12027,alumno019,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+CortesVargasTrapinchEDA12027,alumno075,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+PereiraWangRayquazaEDA12027,alumno145,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+DominguezSotoCleffaEDA12027,alumno036,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+RuizPrietoGolduckEDA12027,alumno114,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+DialloHorvatPonytaEDA12027,alumno173,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+CanoSandshrewEDA12027,alumno189,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+OliveiraAlvarezRattataPonytaEDA12027,alumno068,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+HassanAnderssonUmbreonEDA12027,alumno206,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+	SantiagoReyesLedianEDA12027,alumno055,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+VidalLozanoForretressEDA12027,alumno191,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+ChenMensahGrovyleDugtrioEDA12027,alumno063,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+PatelTraoreEkansClefableEDA12027,alumno013,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+MoralesDominguezPidgeottoEDA12027,alumno090,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+GimenezCamposForretressEDA12027,alumno218,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+SanzVargasUrsaringEDA12027,alumno220,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+ReyesDoduoEDA12027,alumno117,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:51
+VelascoRubioOddishEDA12027,alumno069,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+BakrMoraSandslashEDA12027,alumno182,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+BlancoRomeroSuicuneEDA12027,alumno058,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+DiazMoraPsyduckTentacruelEDA12027,alumno093,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+LorenzoIbanezPinsirEDA12027,alumno192,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+LeonNietoQuagsireMewtwoEDA12027,alumno174,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+MartinLorenzoHoothootEDA12027,alumno051,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+SantosCaballeroSlowkingGengarEDA12027,alumno052,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+GutierrezHidalgoZapdosEDA12027,alumno101,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+RamirezGarridoSentretEDA12027,alumno106,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+MedinaCrespoCharizardVenomothEDA12027,alumno122,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+HassanGarridoDewgongEDA12027,alumno010,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+RussoEstebanSpearowEDA12027,alumno041,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+GomezNunezAerodactylNatuEDA12027,alumno210,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+DialloAnderssonGrimerEDA12027,alumno070,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+EstebanGomezVenusaurEDA12027,alumno105,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+MendezEstebanTeddiursaEDA12027,alumno012,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+AriasMartinDelibirdEDA12027,alumno223,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+GutierrezHoundourEDA12027,alumno003,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+DominguezLopezAriadosEDA12027,alumno169,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+GallardoVicenteMantineEDA12027,alumno066,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+MarinAlonsoCloysterTreeckoEDA12027,alumno032,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+TorresRodriguezIvysaurEDA12027,alumno053,OK,"repo ya existía; escritura concedida",2026-10-09 23:52
+SantanaCaballeroLarvitarMagbyEDA12027,alumno215,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+HerreroCaballeroHeracrossEDA12027,alumno119,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+LorenzoDuranHoothootEDA12027,alumno054,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+IvanovMahmoudParasEDA12027,alumno077,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+AnderssonPopescuCroconawEDA12027,alumno147,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+GutierrezGallegoNinetalesEDA12027,alumno219,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+BenitezCastroPorygonSpinarakEDA12027,alumno017,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+HidalgoSanzTogeticEDA12027,alumno183,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+GarciaHerreraZapdosEDA12027,alumno125,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+CarmonaCaballeroOmanyteEDA12027,alumno056,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-09 23:52
+DumitruMullerWooperEDA12027,alumno224,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:52
+NovakVargasMarillEDA12027,alumno098,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:53
+BlancoMendezRattataEDA12027,alumno204,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:53
+CrespoTorresWeepinbellEDA12027,alumno091,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:53
+MoreauKhalilAmpharosEnteiEDA12027,alumno131,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:53
+AmraniNovakBayleefEDA12027,alumno095,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:53
+TorresDugtrioEDA12027,alumno076,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:53
+FernandezAlonsoXatuEDA12027,alumno034,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:53
+CruzOrtizDunsparceGloomEDA12027,alumno165,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:53
+VicenteDiazSuicuneMagmarEDA12027,alumno129,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:53
+GarciaNietoYanmaRhyhornEDA12027,alumno170,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:54
+GonzalezPrietoPersianEDA12027,alumno144,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:54
+AguilarDelibirdEDA12027,alumno099,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:54
+CarmonaBravoCharmeleonEDA12027,alumno177,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:54
+MoraCabreraButterfreeEDA12027,alumno142,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:54
+MoraGilBellossomEDA12027,alumno087,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:54
+SanzMedinaMukParasectEDA12027,alumno155,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:54
+BenitezHernandezCrobatPoliwagEDA12027,alumno107,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:54
+PastorCortesPrimeapeEDA12027,alumno089,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:54
+MendezMoraSmoochumEDA12027,alumno008,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:54
+ParraGimenezKirliaCloysterEDA12027,alumno001,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:54
+DemirKovacsGranbullEDA12027,alumno121,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:55
+CarrascoCrespoPidgeotEDA12027,alumno111,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:55
+TraoreHorvatSeadraEDA12027,alumno216,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:55
+CabreraCruzWeedleEDA12027,alumno157,ERROR,"la cuenta de GitHub no existe",2026-10-09 23:55
+NowakCanoElectabuzzEDA12027,alumno211,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:55
+CruzEstebanElectabuzzEDA12027,alumno171,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:55
+GallegoCaballeroTyranitarMagbyEDA12027,alumno153,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:55
+EstebanRamosSpearowEDA12027,alumno168,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:55
+WangChenStarmieEDA12027,alumno225,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:55
+SuarezDelgadoYanmaEDA12027,alumno212,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:55
+LorenzoPrietoBulbasaurEDA12027,alumno085,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:56
+RodriguezAlvarezArticunoEDA12027,alumno143,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:56
+RojasBlancoVaporeonJumpluffEDA12027,alumno005,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:56
+RamirezGutierrezNoctowlEDA12027,alumno082,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:56
+CruzPerezSlowpokePsyduckEDA12027,alumno179,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:56
+EstebanGonzalezWooperEDA12027,alumno023,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:56
+NovakPascualSlowpokeEDA12027,alumno108,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:56
+MarquezFuentesDelibirdEDA12027,alumno047,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:56
+RussoMoralesFlaaffyEDA12027,alumno161,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:56
+TorresBenitezSkarmoryVenomothEDA12027,alumno018,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:56
+OliveiraVazquezChikoritaTogeticEDA12027,alumno120,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:57
+OkaforRussoFlaaffyTyphlosionEDA12027,alumno059,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:57
+HaddadGutierrezTorchicEDA12027,alumno137,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:57
+CrespoCamposGloomEDA12027,alumno025,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:57
+DelgadoCanoChanseyEDA12027,alumno180,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:57
+MonteroFuentesTrapinchEDA12027,alumno024,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:57
+BlancoAriasSentretEDA12027,alumno081,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:57
+IvanovAmraniGyaradosTrapinchEDA12027,alumno044,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:57
+FloresNavarroHoundoomEDA12027,alumno080,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-09 23:57
+MendezGimenezChanseyEDA12027,alumno096,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+DominguezCastroElectrodeEDA12027,alumno086,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+RodriguezFerrerKinglerEDA12027,alumno118,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+FerrerPastorSpinarakEDA12027,alumno088,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+SinghPetrovDelibirdEDA12027,alumno028,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+CamaraSanzPiloswineEDA12027,alumno065,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+IbanezAlvarezWeedleEDA12027,alumno123,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+IdrissiWangMarshtompNidorinaEDA12027,alumno061,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+SerranoMonteroQwilfishGardevoirEDA12027,alumno201,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+CastroCruzRattataSlowpokeEDA12027,alumno078,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+MahmoudMensahHitmonleeEDA12027,alumno126,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+DialloOrtegaMeganiumEDA12027,alumno115,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+CastilloDominguezGrovyleEDA12027,alumno149,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+DialloSotoAlakazamEDA12027,alumno045,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+PatelGomezGolemEDA12027,alumno116,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+AriasMedinaAronEDA12027,alumno166,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+SchmidtCastilloMagnemiteEDA12027,alumno104,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+MendezCamposSneaselMagbyEDA12027,alumno050,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+SanchezBellossomEDA12027,alumno136,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+KovacsLozanoBlastoiseEDA12027,alumno226,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+YilmazDuboisHeracrossEDA12027,alumno146,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+GuerreroMarquezChinchouParasectEDA12027,alumno178,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+VazquezMoralesBulbasaurEDA12027,alumno148,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+VazquezSuarezYanmaEDA12027,alumno020,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+IonescuMedinaWeezingEDA12027,alumno072,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+EstebanAipomEDA12027,alumno134,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+CabreraMartinForretressCombuskenEDA12027,alumno002,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+HidalgoIglesiasPoliwhirlEDA12027,alumno172,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+MoralesMedinaTorchicEDA12027,alumno158,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+HorvatAguilarJumpluffBlazikenEDA12027,alumno193,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+PenaCanoGoldeenEDA12027,alumno022,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+FerrerVargasMewtwoEDA12027,alumno071,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+ReyesRamosForretressEDA12027,alumno062,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+HorvatOrtegaForretressEDA12027,alumno139,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+MonteroVicenteUrsaringWigglytuffEDA12027,alumno186,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:00
+RossiCarmonaSlugmaEDA12027,alumno048,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+BravoDelgadoGravelerEDA12027,alumno092,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+NowakMoraMarowakEDA12027,alumno042,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+ReyesGonzalezLickitungHitmonleeEDA12027,alumno084,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+KovacsOkaforPiloswineEDA12027,alumno019,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+CortesVargasTrapinchEDA12027,alumno075,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+PereiraWangRayquazaEDA12027,alumno145,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+DominguezSotoCleffaEDA12027,alumno036,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+RuizPrietoGolduckEDA12027,alumno114,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+DialloHorvatPonytaEDA12027,alumno173,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+CanoSandshrewEDA12027,alumno189,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+OliveiraAlvarezRattataPonytaEDA12027,alumno068,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+HassanAnderssonUmbreonEDA12027,alumno206,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+SantiagoReyesLedianEDA12027,alumno055,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+VidalLozanoForretressEDA12027,alumno191,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+ChenMensahGrovyleDugtrioEDA12027,alumno063,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+PatelTraoreEkansClefableEDA12027,alumno013,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+MoralesDominguezPidgeottoEDA12027,alumno090,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+GimenezCamposForretressEDA12027,alumno218,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+SanzVargasUrsaringEDA12027,alumno220,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+ReyesDoduoEDA12027,alumno117,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+VelascoRubioOddishEDA12027,alumno069,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+BakrMoraSandslashEDA12027,alumno182,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+BlancoRomeroSuicuneEDA12027,alumno058,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+DiazMoraPsyduckTentacruelEDA12027,alumno093,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+LorenzoIbanezPinsirEDA12027,alumno192,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+LeonNietoQuagsireMewtwoEDA12027,alumno174,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+MartinLorenzoHoothootEDA12027,alumno051,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+SantosCaballeroSlowkingGengarEDA12027,alumno052,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+GutierrezHidalgoZapdosEDA12027,alumno101,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+RamirezGarridoSentretEDA12027,alumno106,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+MedinaCrespoCharizardVenomothEDA12027,alumno122,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+HassanGarridoDewgongEDA12027,alumno010,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+RussoEstebanSpearowEDA12027,alumno041,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+GomezNunezAerodactylNatuEDA12027,alumno210,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+DialloAnderssonGrimerEDA12027,alumno070,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+EstebanGomezVenusaurEDA12027,alumno105,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+MendezEstebanTeddiursaEDA12027,alumno012,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:01
+AriasMartinDelibirdEDA12027,alumno223,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+GutierrezHoundourEDA12027,alumno003,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+DominguezLopezAriadosEDA12027,alumno169,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+GallardoVicenteMantineEDA12027,alumno066,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+MarinAlonsoCloysterTreeckoEDA12027,alumno032,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+SantanaCaballeroLarvitarMagbyEDA12027,alumno215,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+HerreroCaballeroHeracrossEDA12027,alumno119,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+LorenzoDuranHoothootEDA12027,alumno054,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+IvanovMahmoudParasEDA12027,alumno077,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+AnderssonPopescuCroconawEDA12027,alumno147,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+GutierrezGallegoNinetalesEDA12027,alumno219,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+BenitezCastroPorygonSpinarakEDA12027,alumno017,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+HidalgoSanzTogeticEDA12027,alumno183,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+GarciaHerreraZapdosEDA12027,alumno125,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+CarmonaCaballeroOmanyteEDA12027,alumno056,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+DumitruMullerWooperEDA12027,alumno224,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+NovakVargasMarillEDA12027,alumno098,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+BlancoMendezRattataEDA12027,alumno204,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+CrespoTorresWeepinbellEDA12027,alumno091,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+MoreauKhalilAmpharosEnteiEDA12027,alumno131,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+AmraniNovakBayleefEDA12027,alumno095,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+TorresDugtrioEDA12027,alumno076,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+FernandezAlonsoXatuEDA12027,alumno034,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+CruzOrtizDunsparceGloomEDA12027,alumno165,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+VicenteDiazSuicuneMagmarEDA12027,alumno129,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+GarciaNietoYanmaRhyhornEDA12027,alumno170,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+GonzalezPrietoPersianEDA12027,alumno144,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+AguilarDelibirdEDA12027,alumno099,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+CarmonaBravoCharmeleonEDA12027,alumno177,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+MoraCabreraButterfreeEDA12027,alumno142,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+MoraGilBellossomEDA12027,alumno087,OK,"repo ya existía; escritura concedida",2026-10-10 00:02
+SanzMedinaMukParasectEDA12027,alumno155,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+BenitezHernandezCrobatPoliwagEDA12027,alumno107,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+PastorCortesPrimeapeEDA12027,alumno089,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+MendezMoraSmoochumEDA12027,alumno008,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+ParraGimenezKirliaCloysterEDA12027,alumno001,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+DemirKovacsGranbullEDA12027,alumno121,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+CarrascoCrespoPidgeotEDA12027,alumno111,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:02
+TraoreHorvatSeadraEDA12027,alumno216,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+NowakCanoElectabuzzEDA12027,alumno211,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+CruzEstebanElectabuzzEDA12027,alumno171,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+GallegoCaballeroTyranitarMagbyEDA12027,alumno153,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+EstebanRamosSpearowEDA12027,alumno168,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+WangChenStarmieEDA12027,alumno225,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+SuarezDelgadoYanmaEDA12027,alumno212,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+LorenzoPrietoBulbasaurEDA12027,alumno085,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+RodriguezAlvarezArticunoEDA12027,alumno143,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+RojasBlancoVaporeonJumpluffEDA12027,alumno005,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+RamirezGutierrezNoctowlEDA12027,alumno082,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+CruzPerezSlowpokePsyduckEDA12027,alumno179,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+EstebanGonzalezWooperEDA12027,alumno023,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+NovakPascualSlowpokeEDA12027,alumno108,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+MarquezFuentesDelibirdEDA12027,alumno047,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+RussoMoralesFlaaffyEDA12027,alumno161,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+TorresBenitezSkarmoryVenomothEDA12027,alumno018,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+OliveiraVazquezChikoritaTogeticEDA12027,alumno120,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+OkaforRussoFlaaffyTyphlosionEDA12027,alumno059,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+HaddadGutierrezTorchicEDA12027,alumno137,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+CrespoCamposGloomEDA12027,alumno025,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+DelgadoCanoChanseyEDA12027,alumno180,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+MonteroFuentesTrapinchEDA12027,alumno024,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+BlancoAriasSentretEDA12027,alumno081,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+IvanovAmraniGyaradosTrapinchEDA12027,alumno044,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+FloresNavarroHoundoomEDA12027,alumno080,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 00:03
+CarrascoDominguezMukEDA12027,alumno213,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:03
+OrtizPenaClefairyGroudonEDA12027,alumno109,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:03
+LeonMiltankEDA12027,alumno094,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:03
+GutierrezGallardoXatuEDA12027,alumno151,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:04
+EstebanRamirezMukEDA12027,alumno043,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:04
+HernandezMarquezSnubbullEDA12027,alumno014,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:04
+IbanezLorenzoIgglybuffEDA12027,alumno127,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:04
+FloresDuranAzumarillWooperEDA12027,alumno124,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:04
+TorresXatuEDA12027,alumno156,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:04
+HorvatRossiCuboneEDA12027,alumno222,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:04
+MensahIglesiasAronEDA12027,alumno057,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:04
+ReyesCabreraMagmarEDA12027,alumno029,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:04
+GallegoNavarroLarvitarEDA12027,alumno097,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:04
+OliveiraGuerreroPinsirCelebiEDA12027,alumno074,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:05
+NguyenMensahYanmaEDA12027,alumno083,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:05
+ReyesCastilloGastlyEDA12027,alumno130,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:05
+AlonsoBenitezChinchouEDA12027,alumno035,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:05
+CaballeroLorenzoLedybaAmpharosEDA12027,alumno207,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:05
+SinghCarrascoLaprasEDA12027,alumno033,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:05
+ParraMoyaDodrioEDA12027,alumno150,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:05
+KayaBenitezNidokingExeggcuteEDA12027,alumno163,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:05
+KovacsCarmonaCharmeleonEDA12027,alumno227,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:05
+JimenezGarridoMarshtompEDA12027,alumno046,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:05
+AlonsoSanchezSmoochumEDA12027,alumno039,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:06
+MartinezRodriguezRaltsEDA12027,alumno132,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:06
+OliveiraHerreraPinsirEDA12027,alumno198,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:06
+SolerCarmonaZubatEDA12027,alumno176,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:06
+MolinaFernandezForretressEDA12027,alumno040,PENDIENTE,"repo creado; invitación a la organización pendiente de aceptar",2026-10-10 00:06
+MendezGimenezChanseyEDA12027,alumno096,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:36
+DominguezCastroElectrodeEDA12027,alumno086,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+RodriguezFerrerKinglerEDA12027,alumno118,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+FerrerPastorSpinarakEDA12027,alumno088,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+SinghPetrovDelibirdEDA12027,alumno028,OK,"repo ya existía; escritura concedida",2026-10-10 13:37
+CamaraSanzPiloswineEDA12027,alumno065,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+IbanezAlvarezWeedleEDA12027,alumno123,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+IdrissiWangMarshtompNidorinaEDA12027,alumno061,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+SerranoMonteroQwilfishGardevoirEDA12027,alumno201,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+CastroCruzRattataSlowpokeEDA12027,alumno078,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+MahmoudMensahHitmonleeEDA12027,alumno126,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+DialloOrtegaMeganiumEDA12027,alumno115,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+CastilloDominguezGrovyleEDA12027,alumno149,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+DialloSotoAlakazamEDA12027,alumno045,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+PatelGomezGolemEDA12027,alumno116,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+AriasMedinaAronEDA12027,alumno166,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+SchmidtCastilloMagnemiteEDA12027,alumno104,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+MendezCamposSneaselMagbyEDA12027,alumno050,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+SanchezBellossomEDA12027,alumno136,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+KovacsLozanoBlastoiseEDA12027,alumno226,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+YilmazDuboisHeracrossEDA12027,alumno146,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+GuerreroMarquezChinchouParasectEDA12027,alumno178,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+VazquezMoralesBulbasaurEDA12027,alumno148,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+VazquezSuarezYanmaEDA12027,alumno020,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+IonescuMedinaWeezingEDA12027,alumno072,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+EstebanAipomEDA12027,alumno134,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+CabreraMartinForretressCombuskenEDA12027,alumno002,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+HidalgoIglesiasPoliwhirlEDA12027,alumno172,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+MoralesMedinaTorchicEDA12027,alumno158,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+HorvatAguilarJumpluffBlazikenEDA12027,alumno193,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+PenaCanoGoldeenEDA12027,alumno022,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+FerrerVargasMewtwoEDA12027,alumno071,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+ReyesRamosForretressEDA12027,alumno062,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+HorvatOrtegaForretressEDA12027,alumno139,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+MonteroVicenteUrsaringWigglytuffEDA12027,alumno186,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+RossiCarmonaSlugmaEDA12027,alumno048,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+BravoDelgadoGravelerEDA12027,alumno092,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+NowakMoraMarowakEDA12027,alumno042,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+ReyesGonzalezLickitungHitmonleeEDA12027,alumno084,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:37
+KovacsOkaforPiloswineEDA12027,alumno019,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+CortesVargasTrapinchEDA12027,alumno075,OK,"repo ya existía; escritura concedida",2026-10-10 13:38
+PereiraWangRayquazaEDA12027,alumno145,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+DominguezSotoCleffaEDA12027,alumno036,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+RuizPrietoGolduckEDA12027,alumno114,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+DialloHorvatPonytaEDA12027,alumno173,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+CanoSandshrewEDA12027,alumno189,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+OliveiraAlvarezRattataPonytaEDA12027,alumno068,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+HassanAnderssonUmbreonEDA12027,alumno206,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+SantiagoReyesLedianEDA12027,alumno055,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+VidalLozanoForretressEDA12027,alumno191,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+ChenMensahGrovyleDugtrioEDA12027,alumno063,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+PatelTraoreEkansClefableEDA12027,alumno013,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+MoralesDominguezPidgeottoEDA12027,alumno090,OK,"repo ya existía; escritura concedida",2026-10-10 13:38
+GimenezCamposForretressEDA12027,alumno218,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+SanzVargasUrsaringEDA12027,alumno220,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+ReyesDoduoEDA12027,alumno117,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+VelascoRubioOddishEDA12027,alumno069,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+BakrMoraSandslashEDA12027,alumno182,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+BlancoRomeroSuicuneEDA12027,alumno058,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+DiazMoraPsyduckTentacruelEDA12027,alumno093,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+LorenzoIbanezPinsirEDA12027,alumno192,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+LeonNietoQuagsireMewtwoEDA12027,alumno174,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+MartinLorenzoHoothootEDA12027,alumno051,OK,"repo ya existía; escritura concedida",2026-10-10 13:38
+SantosCaballeroSlowkingGengarEDA12027,alumno052,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+GutierrezHidalgoZapdosEDA12027,alumno101,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+RamirezGarridoSentretEDA12027,alumno106,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+MedinaCrespoCharizardVenomothEDA12027,alumno122,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+HassanGarridoDewgongEDA12027,alumno010,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+RussoEstebanSpearowEDA12027,alumno041,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+GomezNunezAerodactylNatuEDA12027,alumno210,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+DialloAnderssonGrimerEDA12027,alumno070,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+EstebanGomezVenusaurEDA12027,alumno105,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+MendezEstebanTeddiursaEDA12027,alumno012,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+AriasMartinDelibirdEDA12027,alumno223,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+GutierrezHoundourEDA12027,alumno003,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+DominguezLopezAriadosEDA12027,alumno169,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:38
+GallardoVicenteMantineEDA12027,alumno066,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+MarinAlonsoCloysterTreeckoEDA12027,alumno032,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+SantanaCaballeroLarvitarMagbyEDA12027,alumno215,OK,"repo ya existía; escritura concedida",2026-10-10 13:39
+HerreroCaballeroHeracrossEDA12027,alumno119,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+LorenzoDuranHoothootEDA12027,alumno054,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+IvanovMahmoudParasEDA12027,alumno077,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+AnderssonPopescuCroconawEDA12027,alumno147,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+GutierrezGallegoNinetalesEDA12027,alumno219,OK,"repo ya existía; escritura concedida",2026-10-10 13:39
+BenitezCastroPorygonSpinarakEDA12027,alumno017,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+HidalgoSanzTogeticEDA12027,alumno183,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+GarciaHerreraZapdosEDA12027,alumno125,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+CarmonaCaballeroOmanyteEDA12027,alumno056,OK,"repo ya existía; escritura concedida",2026-10-10 13:39
+DumitruMullerWooperEDA12027,alumno224,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+NovakVargasMarillEDA12027,alumno098,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+BlancoMendezRattataEDA12027,alumno204,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+CrespoTorresWeepinbellEDA12027,alumno091,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+MoreauKhalilAmpharosEnteiEDA12027,alumno131,OK,"repo ya existía; escritura concedida",2026-10-10 13:39
+AmraniNovakBayleefEDA12027,alumno095,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+TorresDugtrioEDA12027,alumno076,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+FernandezAlonsoXatuEDA12027,alumno034,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+CruzOrtizDunsparceGloomEDA12027,alumno165,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+VicenteDiazSuicuneMagmarEDA12027,alumno129,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+GarciaNietoYanmaRhyhornEDA12027,alumno170,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+GonzalezPrietoPersianEDA12027,alumno144,OK,"repo ya existía; escritura concedida",2026-10-10 13:39
+AguilarDelibirdEDA12027,alumno099,OK,"repo ya existía; escritura concedida",2026-10-10 13:39
+CarmonaBravoCharmeleonEDA12027,alumno177,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+MoraCabreraButterfreeEDA12027,alumno142,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+SanzMedinaMukParasectEDA12027,alumno155,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+BenitezHernandezCrobatPoliwagEDA12027,alumno107,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+PastorCortesPrimeapeEDA12027,alumno089,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+MendezMoraSmoochumEDA12027,alumno008,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+ParraGimenezKirliaCloysterEDA12027,alumno001,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+DemirKovacsGranbullEDA12027,alumno121,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:39
+CarrascoCrespoPidgeotEDA12027,alumno111,OK,"repo ya existía; escritura concedida",2026-10-10 13:40
+TraoreHorvatSeadraEDA12027,alumno216,OK,"repo ya existía; escritura concedida",2026-10-10 13:40
+NowakCanoElectabuzzEDA12027,alumno211,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+CruzEstebanElectabuzzEDA12027,alumno171,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+GallegoCaballeroTyranitarMagbyEDA12027,alumno153,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+EstebanRamosSpearowEDA12027,alumno168,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+WangChenStarmieEDA12027,alumno225,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+SuarezDelgadoYanmaEDA12027,alumno212,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+LorenzoPrietoBulbasaurEDA12027,alumno085,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+RodriguezAlvarezArticunoEDA12027,alumno143,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+RojasBlancoVaporeonJumpluffEDA12027,alumno005,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+RamirezGutierrezNoctowlEDA12027,alumno082,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+CruzPerezSlowpokePsyduckEDA12027,alumno179,OK,"repo ya existía; escritura concedida",2026-10-10 13:40
+EstebanGonzalezWooperEDA12027,alumno023,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+NovakPascualSlowpokeEDA12027,alumno108,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+MarquezFuentesDelibirdEDA12027,alumno047,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+RussoMoralesFlaaffyEDA12027,alumno161,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+			TorresBenitezSkarmoryVenomothEDA12027,alumno018,OK,"repo ya existía; escritura concedida",2026-10-10 13:40
+			OliveiraVazquezChikoritaTogeticEDA12027,alumno120,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+	 OkaforRussoFlaaffyTyphlosionEDA12027,alumno059,OK,"repo ya existía; escritura concedida",2026-10-10 13:40
+HaddadGutierrezTorchicEDA12027,alumno137,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+	CrespoCamposGloomEDA12027,alumno025,OK,"repo ya existía; escritura concedida",2026-10-10 13:40
+	DelgadoCanoChanseyEDA12027,alumno180,OK,"repo ya existía; escritura concedida",2026-10-10 13:40
+	MonteroFuentesTrapinchEDA12027,alumno024,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+	BlancoAriasSentretEDA12027,alumno081,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+IvanovAmraniGyaradosTrapinchEDA12027,alumno044,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+FloresNavarroHoundoomEDA12027,alumno080,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+CarrascoDominguezMukEDA12027,alumno213,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+OrtizPenaClefairyGroudonEDA12027,alumno109,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+LeonMiltankEDA12027,alumno094,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+GutierrezGallardoXatuEDA12027,alumno151,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+EstebanRamirezMukEDA12027,alumno043,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+HernandezMarquezSnubbullEDA12027,alumno014,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:40
+IbanezLorenzoIgglybuffEDA12027,alumno127,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:41
+FloresDuranAzumarillWooperEDA12027,alumno124,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:41
+TorresXatuEDA12027,alumno156,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:41
+HorvatRossiCuboneEDA12027,alumno222,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:41
+MensahIglesiasAronEDA12027,alumno057,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:41
+ReyesCabreraMagmarEDA12027,alumno029,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:41
+GallegoNavarroLarvitarEDA12027,alumno097,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:41
+OliveiraGuerreroPinsirCelebiEDA12027,alumno074,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:41
+NguyenMensahYanmaEDA12027,alumno083,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:41
+ReyesCastilloGastlyEDA12027,alumno130,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:41
+AlonsoBenitezChinchouEDA12027,alumno035,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:41
+CaballeroLorenzoLedybaAmpharosEDA12027,alumno207,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:41
+SinghCarrascoLaprasEDA12027,alumno033,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:41
+ParraMoyaDodrioEDA12027,alumno150,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:41
+KayaBenitezNidokingExeggcuteEDA12027,alumno163,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:41
+KovacsCarmonaCharmeleonEDA12027,alumno227,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:41
+JimenezGarridoMarshtompEDA12027,alumno046,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:41
+AlonsoSanchezSmoochumEDA12027,alumno039,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:41
+MartinezRodriguezRaltsEDA12027,alumno132,OK,"repo ya existía; escritura concedida",2026-10-10 13:41
+OliveiraHerreraPinsirEDA12027,alumno198,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:41
+SolerCarmonaZubatEDA12027,alumno176,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:41
+MolinaFernandezForretressEDA12027,alumno040,PENDIENTE,"sigue sin aceptar la invitación a la organización",2026-10-10 13:41
+
+
+
+
+			
+				
+					
+						
+							
